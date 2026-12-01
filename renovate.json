@@ -6,8 +6,6 @@
     ":prConcurrentLimit10"
   ],
   "github-actions": {
-    "managerFilePatterns": [
-      "/(^|/)\\.github/workflows/[^/]+\\.ya?ml$/"
-    ]
+    "managerFilePatterns": ["/(^|/)\\.github/workflows/[^/]+\\.ya?ml$/"]
   }
 }
